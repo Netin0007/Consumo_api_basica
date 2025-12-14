@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.erro {
+  color: red;
+}
+
+ul {
+  margin-top: 15px;
+}
+
+li {
+  margin-bottom: 8px;
+}
